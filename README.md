@@ -1,26 +1,68 @@
-<p align="center">
-  <img src="imagenes/banner_senprende.png" alt="Banner SENPRENDE" width="800">
-</p>
+<div align="center">
 
-## Sobre este repositorio
+<img src="imagenes/banner_senprende.png" alt="Banner SENPRENDE" width="900">
 
-Aquí reúno mis ejercicios y apuntes del curso de Python de la beca SENPRENDE, a la que fui seleccionada junto con otras 99 personas.
+<br>
 
-<p align="center">
-  <img src="imagenes/beca_senprende_seleccion.png" alt="Anuncio de selección para la beca SENPRENDE" width="350">
-</p>
+# 🐍 Guía de Python para principiantes
 
-# Guía de Python para principiantes
+### Mis apuntes, ejemplos y ejercicios del curso · Beca SENPRENDE
 
-*Variables, tipos de datos, operadores, texto, listas, condicionales, bucles y funciones, con ejemplos y los errores que más confunden.*
+<img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14">
+<img src="https://img.shields.io/badge/Beca-SENPRENDE-7C3AED?style=for-the-badge" alt="Beca SENPRENDE">
+<img src="https://img.shields.io/badge/Hecho_con-VS_Code-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+<img src="https://img.shields.io/badge/Estado-Aprendiendo-F59E0B?style=for-the-badge" alt="Estado: aprendiendo">
 
-## Cómo usar esta guía
+</div>
 
-Los comentarios con `#` indican lo que debería aparecer en pantalla. Leer no basta: la lógica se entrena escribiendo código, equivocándose y corrigiendo.
+---
 
-Todos los ejemplos usan comillas simples `'` para el texto. En Python son iguales a las dobles `"`, pero así el código queda más limpio.
+## 🎓 Sobre este repositorio
+
+<table>
+<tr>
+<td valign="top">
+
+Aquí reúno mis **apuntes, ejemplos y ejercicios** del curso de Python de la beca **SENPRENDE**, a la que fui seleccionada junto con otras 99 personas.
+
+La guía explica cada tema con ejemplos y con **los errores que más confunden**. Cada capítulo está plegado: haz clic en **▶ Abrir capítulo** para leerlo.
+
+**Cómo usarla:** copia cada ejemplo en un archivo `.py` de VS Code, ejecútalo y **modifícalo** para ver qué cambia. Los comentarios con `#` muestran lo que debería aparecer en pantalla. Leer no basta: la lógica se entrena escribiendo código, equivocándose y corrigiendo.
+
+> [!NOTE]
+> Todos los ejemplos usan comillas simples `'` para el texto. En Python son iguales a las dobles `"`, pero así el código queda más limpio.
+
+</td>
+<td align="center" width="300">
+
+<img src="imagenes/beca_senprende_seleccion.png" width="280" alt="Anuncio de selección de la beca SENPRENDE">
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Contenido
+
+🟣 **Fundamentos** — [1. print()](#1-mostrar-información-con-print) · [2. Variables](#2-variables) · [3. Tipos de datos](#3-tipos-de-datos) · [4. Operadores aritméticos](#4-operadores-aritméticos) · [5. Comparación y lógicos](#5-operadores-de-comparación-y-lógicos)
+
+🔵 **Datos** — [6. Texto](#6-texto-cadenas) · [7. input()](#7-entrada-del-usuario-con-input) · [8. Listas](#8-listas-arreglos)
+
+🟡 **Control de flujo** — [9. if / elif / else](#9-condicionales-if-elif-else) · [10. while](#10-ciclo-while) · [11. for](#11-ciclo-for)
+
+🩵 **Funciones y práctica** — [12. Funciones](#12-funciones) · [13. Errores y práctica](#13-cómo-leer-los-errores-y-cómo-practicar)
+
+---
 
 ## 1. Mostrar información con print()
+
+![Fundamentos](https://img.shields.io/badge/Fundamentos-7C3AED?style=flat-square)
+
+<details>
+<summary><b>🟣 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 ```python
 print('Hola')                    # Hola
@@ -31,13 +73,24 @@ print(' listo')                  # Fin! listo
 print()                          # imprime una línea en blanco
 ```
 
-Detalles que se pasan por alto:
+**Detalles que se pasan por alto:**
 
 - Lo que va entre comillas es texto literal. Lo que va sin comillas se interpreta como variable o número. `print(edad)` muestra el valor guardado; `print('edad')` muestra la palabra «edad».
 - Puedes imprimir varios valores separados por coma sin convertirlos a texto. Python pone un espacio entre ellos.
 - `sep` cambia el separador y `end` cambia lo que se imprime al final (por defecto, un salto de línea).
 
+</details>
+
+---
+
 ## 2. Variables
+
+![Fundamentos](https://img.shields.io/badge/Fundamentos-7C3AED?style=flat-square)
+
+<details>
+<summary><b>🟣 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 Una variable es un nombre que apunta a un valor guardado en memoria.
 
@@ -96,10 +149,21 @@ x = 10
 print(y)   # 5, y no cambió
 ```
 
+</details>
+
+---
+
 ## 3. Tipos de datos
 
+![Fundamentos](https://img.shields.io/badge/Fundamentos-7C3AED?style=flat-square)
+
+<details>
+<summary><b>🟣 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
+
 | Tipo | Qué guarda | Ejemplos |
-| --- | --- | --- |
+|---|---|---|
 | `int` | números enteros | `7`, `-3`, `0` |
 | `float` | números decimales | `3.14`, `-0.5`, `2.0` |
 | `str` | texto | `'hola'`, `'25'` |
@@ -114,7 +178,8 @@ print(type(True))      # <class 'bool'>
 print(type([1, 2]))    # <class 'list'>
 ```
 
-**Detalle clave:** `'25'` (con comillas) es texto, `25` es número. Se ven parecidos pero se comportan distinto.
+> [!IMPORTANT]
+> `'25'` (con comillas) es texto, `25` es número. Se ven parecidos pero se comportan distinto.
 
 ### Conversión de tipos
 
@@ -139,9 +204,21 @@ print(int(float('3.5')))   # 3 (primero float, luego int)
 print(int('hola'))    # ValueError
 ```
 
-Otro detalle: la división `/` siempre devuelve `float`, aunque sea exacta: `10 / 2` da `5.0`, no `5`.
+> [!TIP]
+> La división `/` siempre devuelve `float`, aunque sea exacta: `10 / 2` da `5.0`, no `5`.
+
+</details>
+
+---
 
 ## 4. Operadores aritméticos
+
+![Fundamentos](https://img.shields.io/badge/Fundamentos-7C3AED?style=flat-square)
+
+<details>
+<summary><b>🟣 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 ```python
 print(7 + 2)     # 9     suma
@@ -187,7 +264,8 @@ print(-2 ** 2)         # -4 (se calcula 2**2 y luego se niega)
 print((-2) ** 2)       # 4
 ```
 
-Si dudas del orden, usa paréntesis. Nadie se molesta por paréntesis de más.
+> [!TIP]
+> Si dudas del orden, usa paréntesis. Nadie se molesta por paréntesis de más.
 
 ### Operadores abreviados
 
@@ -210,9 +288,23 @@ print(round(2.5), round(3.5)) # 2 4 (Python redondea .5 al par más cercano)
 print(5 / 0)                  # ZeroDivisionError
 ```
 
-El primer caso no es un error de Python: las computadoras guardan los decimales de forma aproximada. Por eso, **no compares decimales con `==`**; redondea antes.
+El primer caso no es un error de Python: las computadoras guardan los decimales de forma aproximada.
+
+> [!WARNING]
+> **No compares decimales con `==`**; redondea antes.
+
+</details>
+
+---
 
 ## 5. Operadores de comparación y lógicos
+
+![Fundamentos](https://img.shields.io/badge/Fundamentos-7C3AED?style=flat-square)
+
+<details>
+<summary><b>🟣 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 ### Comparación (siempre devuelven `True` o `False`)
 
@@ -224,7 +316,8 @@ print(a < b)     # True
 print(a >= 5)    # True
 ```
 
-**El error número uno:** usar `=` donde va `==`.
+> [!WARNING]
+> **El error número uno:** usar `=` donde va `==`.
 
 ```python
 if a = 5:     # ERROR de sintaxis: eso asigna
@@ -267,7 +360,7 @@ print(not (edad > 30))                # True
 Tabla de verdad rápida:
 
 | A | B | A and B | A or B |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | True | True | True | True |
 | True | False | False | True |
 | False | True | False | True |
@@ -325,9 +418,23 @@ x = 0
 print(x != 0 and 10 / x > 1)   # False, y no hay error de división por cero
 ```
 
+</details>
+
+---
+
 ## 6. Texto (cadenas)
 
-### Crear, unir y repetir
+![Datos](https://img.shields.io/badge/Datos-2563EB?style=flat-square)
+
+<details>
+<summary><b>🔵 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
+
+<details>
+<summary>🔹 <b>Crear, unir, repetir y medir</b></summary>
+
+&nbsp;
 
 ```python
 saludo = 'Hola'
@@ -337,17 +444,20 @@ print('-' * 20)                 # --------------------
 print('''Texto
 de varias
 líneas''')
+
+print(len('Python'))       # 6
+print(len('hola mundo'))   # 10 (el espacio cuenta)
+print(len(''))            # 0
 ```
 
-### Longitud con `len()`
+</details>
 
-```python
-print(len('Python'))    # 6
-print(len('hola mundo')) # 10 (el espacio cuenta)
-print(len(''))           # 0
-```
+<details>
+<summary>🔹 <b>Índices: la posición de cada letra</b></summary>
 
-### Índices: cada letra tiene una posición, y se empieza a contar desde 0
+&nbsp;
+
+Cada letra tiene una posición y se empieza a contar desde **0**.
 
 ```
  P   y   t   h   o   n
@@ -366,9 +476,15 @@ print(palabra[6])     # IndexError: no existe esa posición
 
 La última posición válida siempre es `len(texto) - 1`.
 
-### Rebanadas (slicing): `texto[inicio:fin]`
+</details>
 
-La regla que más confunde: **el inicio se incluye, el fin NO se incluye.**
+<details>
+<summary>🔹 <b>Rebanadas (slicing): <code>texto[inicio:fin]</code></b></summary>
+
+&nbsp;
+
+> [!IMPORTANT]
+> La regla que más confunde: **el inicio se incluye, el fin NO se incluye.**
 
 ```python
 feedback = 'Excelente clase, el profesor explica muy bien'
@@ -391,14 +507,6 @@ print(feedback[-4:])     # bien (los últimos 4 caracteres)
 print(feedback[:])       # copia completa
 ```
 
-**Con paso** `[inicio:fin:paso]`:
-
-```python
-print('abcdefgh'[::2])     # aceg (de 2 en 2)
-print('abcdefgh'[1::2])    # bdfh
-print('hola'[::-1])        # aloh (al revés, útil para palíndromos)
-```
-
 **Dato útil:** un índice fuera de rango da error, pero una rebanada fuera de rango no:
 
 ```python
@@ -416,7 +524,127 @@ else:
 print(resumen)    # Excelente cla...
 ```
 
-### Las cadenas son inmutables
+</details>
+
+<details>
+<summary>🔹 <b>Rebanadas con paso: <code>texto[inicio:fin:paso]</code></b> &nbsp;⭐ <i>nuevo</i></summary>
+
+&nbsp;
+
+El tercer número es el **paso**: de cuánto en cuánto se avanza.
+
+```
+texto[inicio : fin : paso]
+```
+
+- **Paso positivo:** camina hacia la **derecha**, saltando de `paso` en `paso`.
+- **Paso negativo:** camina hacia la **izquierda**. Por eso el `inicio` tiene que estar a la derecha del `fin`.
+- **El `fin` nunca se incluye**, igual que antes.
+- Si omites `inicio` o `fin`, Python elige solo según la dirección:
+
+| Paso | Si omites el inicio | Si omites el fin |
+|---|---|---|
+| positivo (`2`) | empieza en la **primera** letra | llega hasta la **última** letra |
+| negativo (`-2`) | empieza en la **última** letra | llega hasta la **primera** letra |
+
+#### Con paso positivo
+
+```python
+abc = 'abcdefghijklmnopqrstuvwxyz'   # 26 letras, posiciones 0 a 25
+
+print(abc[::2])       # acegikmoqsuwy   (posiciones 0, 2, 4, 6...)
+print(abc[1::2])      # bdfhjlnprtvxz   (posiciones 1, 3, 5, 7...)
+print(abc[8::2])      # ikmoqsuwy       (desde la 8, que es 'i', de 2 en 2)
+print(abc[::3])       # adgjmpsvy       (de 3 en 3)
+print(abc[2:20:4])    # cgkos           (posiciones 2, 6, 10, 14, 18)
+```
+
+Cómo leer `abc[8::2]`: «empieza en la posición 8, ve hasta el final, y salta de 2 en 2».
+
+#### Con paso negativo
+
+```python
+print(abc[::-1])      # zyxwvutsrqponmlkjihgfedcba   (todo al revés)
+print(abc[::-2])      # zxvtrpnljhfdb   (desde la última, de 2 en 2 hacia atrás)
+print(abc[-1::-5])    # zupkfa          (desde la última, de 5 en 5 hacia atrás)
+print(abc[10:2:-1])   # kjihgfed        (de la 10 hasta ANTES de la 2, hacia atrás)
+print(abc[20:5:-3])   # uroli           (posiciones 20, 17, 14, 11, 8)
+```
+
+Fíjate en `abc[10:2:-1]`: el inicio (10) es mayor que el fin (2) porque vamos hacia atrás. Y la posición 2 **no** se incluye.
+
+> [!WARNING]
+> Si el paso va en una dirección y el inicio/fin en la otra, el resultado es un texto **vacío**, sin error:
+>
+> ```python
+> print(repr(abc[5:2]))     # '' (con paso positivo no se puede ir de la 5 a la 2)
+> print(abc[2:5:-1])        # '' (con paso negativo, tampoco)
+> ```
+>
+> Y un paso de `0` sí da error: `abc[::0]` → `ValueError: slice step cannot be zero`.
+
+#### Con una frase
+
+```python
+t = 'Python es genial'
+```
+
+```
+ P  y  t  h  o  n     e  s     g  e  n  i  a  l
+ 0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15
+```
+
+(En las posiciones 6 y 9 hay espacios.)
+
+```python
+print(t[::2])       # Pto sgna             (posiciones 0, 2, 4, 6, 8, 10, 12, 14)
+print(t[1::2])      # yhne eil             (posiciones 1, 3, 5, 7, 9, 11, 13, 15)
+print(t[8::2])      # sgna                 (posiciones 8, 10, 12, 14)
+print(t[2:10:3])    # tns                  (posiciones 2, 5, 8)
+print(t[::-1])      # laineg se nohtyP     (al revés)
+print(t[::-2])      # lie enhy             (posiciones 15, 13, 11, 9, 7, 5, 3, 1)
+print(t[-1::-3])    # ln  hP               (posiciones 15, 12, 9, 6, 3, 0)
+```
+
+#### Cómo leer cualquier rebanada
+
+| Escritura | Qué significa |
+|---|---|
+| `t[:]` | copia completa |
+| `t[3:]` | desde la posición 3 hasta el final |
+| `t[:3]` | desde el inicio hasta **antes** de la 3 |
+| `t[-3:]` | las últimas 3 letras |
+| `t[:-3]` | todo menos las últimas 3 letras |
+| `t[::2]` | una letra sí y una no (empezando por la primera) |
+| `t[1::2]` | una letra sí y una no (empezando por la segunda) |
+| `t[8::2]` | desde la posición 8, de 2 en 2 |
+| `t[::-1]` | el texto al revés |
+| `t[::-2]` | al revés, de 2 en 2 |
+
+#### Usos prácticos
+
+```python
+palabra = 'reconocer'
+print(palabra == palabra[::-1])     # True: es un palíndromo
+
+codigo = 'A1B2C3D4'
+print(codigo[::2])                  # ABCD (las letras)
+print(codigo[1::2])                 # 1234 (los números)
+
+archivo = 'foto.png'
+print(archivo[:-4])                 # foto  (quita los últimos 4 caracteres)
+print(archivo[-3:])                 # png   (la extensión)
+```
+
+> [!TIP]
+> Si te pierdes, **escribe los índices debajo del texto** y ve marcando con el dedo qué posiciones se visitan. Es lo que haría cualquier programador al empezar.
+
+</details>
+
+<details>
+<summary>🔹 <b>Las cadenas son inmutables</b></summary>
+
+&nbsp;
 
 No puedes cambiar una letra directamente; creas un texto nuevo:
 
@@ -426,9 +654,17 @@ palabra[0] = 'J'                 # TypeError
 palabra = 'J' + palabra[1:]      # Jython
 ```
 
-### Métodos de texto
+</details>
 
-Un método se escribe con punto: `texto.metodo()`. **Ninguno modifica el texto original; devuelven uno nuevo.** Si quieres conservar el resultado, guárdalo en una variable.
+<details>
+<summary>🔹 <b>Métodos de texto: mayúsculas, espacios y más</b> &nbsp;⭐ <i>ampliado</i></summary>
+
+&nbsp;
+
+Un método se escribe con punto: `texto.metodo()`.
+
+> [!IMPORTANT]
+> **Ningún método modifica el texto original; devuelven uno nuevo.** Si quieres conservar el resultado, guárdalo en una variable.
 
 ```python
 frase = '  Hola Mundo  '
@@ -442,21 +678,55 @@ print(frase)              #   Hola Mundo   (el original no cambió)
 frase = frase.strip()     # así sí se guarda el cambio
 ```
 
-Otros métodos muy usados:
+#### `capitalize()` y `title()`
+
+```python
+print('hOLA mUNDO'.capitalize())     # Hola mundo
+print('PYTHON'.capitalize())         # Python   (el resto lo pasa a minúscula)
+print('python es genial'.capitalize())   # Python es genial  (solo la primera letra de TODO el texto)
+print('python es genial'.title())        # Python Es Genial  (la primera letra de CADA palabra)
+print('hola. adiós'.capitalize())    # Hola. adiós
+print('hola. adiós'.title())         # Hola. Adiós
+print('3 gatos'.capitalize())        # 3 gatos  (si empieza con número, no cambia nada)
+```
+
+| Método | Qué hace | `'hOLA mUNDO'` queda |
+|---|---|---|
+| `lower()` | todo en minúsculas | `hola mundo` |
+| `upper()` | todo en mayúsculas | `HOLA MUNDO` |
+| `capitalize()` | primera letra del texto en mayúscula, el resto en minúscula | `Hola mundo` |
+| `title()` | primera letra de cada palabra en mayúscula | `Hola Mundo` |
+
+#### `replace()`: reemplazar texto
+
+`texto.replace(buscar, nuevo)` cambia **todas** las apariciones. Con un tercer número, limita cuántas.
+
+```python
+print('banana'.replace('a', 'o'))          # bonono
+print('banana'.replace('a', 'o', 2))       # bonona   (solo las 2 primeras)
+print('banana'.replace('na', ''))          # ba       (reemplazar por '' borra)
+print(' a b c '.replace(' ', ''))          # abc      (quita TODOS los espacios)
+print('a-b-c'.replace('-', ' ').upper())   # A B C    (puedes encadenar métodos)
+print('Hola'.replace('h', 'j'))            # Hola     (distingue mayúsculas: no encontró 'h')
+print('hola'.replace('z', 'y'))            # hola     (si no existe, no pasa nada ni da error)
+```
+
+Como no modifica el original, para guardar el cambio:
+
+```python
+texto = 'Me gusta el café'
+texto = texto.replace('café', 'té')
+print(texto)    # Me gusta el té
+```
+
+#### Contar y comprobar
 
 ```python
 t = 'python es genial y python es divertido'
-print(t.title())                  # Python Es Genial Y Python Es Divertido
-print(t.capitalize())             # Python es genial y python es divertido
-print(t.replace('python', 'Java'))   # Java es genial y Java es divertido
 print(t.count('python'))          # 2
 print(t.startswith('python'))     # True
 print(t.endswith('divertido'))    # True
-```
 
-**Verificar contenido:**
-
-```python
 print('2024'.isdigit())    # True: solo dígitos
 print('20a4'.isdigit())    # False
 print('hola'.isalpha())    # True: solo letras
@@ -465,20 +735,47 @@ print('hola1'.isalpha())   # False
 
 `isdigit()` es ideal para validar antes de convertir con `int()`.
 
-### `find()`: buscar dónde está algo
+</details>
 
-`find()` devuelve la posición de la **primera** coincidencia, y `-1` si no la encuentra.
+<details>
+<summary>🔹 <b>Buscar posiciones: <code>find()</code> e <code>index()</code></b> &nbsp;⭐ <i>ampliado</i></summary>
+
+&nbsp;
+
+Los dos devuelven la posición de la **primera** coincidencia. La diferencia está en qué pasa cuando **no** encuentran nada.
 
 ```python
 feedback = 'Excelente clase, el profesor explica muy bien'
+
+# find()
 print(feedback.find('clase'))       # 10
 print(feedback.find('profesor'))    # 18
-print(feedback.find('python'))      # -1 (no está)
+print(feedback.find('python'))      # -1 (no está, devuelve -1)
 print(feedback.find('e'))           # 3 (solo la primera)
 print(feedback.find('e', 4))        # 5 (empieza a buscar desde la posición 4)
+
+# index()
+print(feedback.index('clase'))      # 10
+print(feedback.index('python'))     # ValueError: substring not found
 ```
 
-Combinado con rebanadas es muy poderoso:
+| | `find()` | `index()` |
+|---|---|---|
+| Si lo encuentra | devuelve la posición | devuelve la posición |
+| Si **no** lo encuentra | devuelve `-1` | **da error** (`ValueError`) |
+| Cuándo usarlo | cuando que no esté es normal y quieres comprobarlo | cuando debería estar y, si no está, es un problema |
+
+También puedes buscar desde la derecha con `rfind()` y `rindex()`, que dan la **última** coincidencia, y empezar a buscar en una posición con un segundo número:
+
+```python
+print('banana'.index('a'))        # 1 (la primera 'a')
+print('banana'.index('a', 2))     # 3 (la primera 'a' desde la posición 2)
+print('banana'.rindex('a'))       # 5 (la última 'a')
+print('banana'.rfind('a'))        # 5
+print('banana'.find('x'))         # -1
+```
+
+**Combinado con rebanadas es muy poderoso:**
 
 ```python
 coma = feedback.find(',')           # 15
@@ -489,14 +786,20 @@ if feedback.find('profesor') != -1:
     print('Menciona al profesor')
 ```
 
-Cuidado: como `find` devuelve `-1` cuando no encuentra, **no uses** `if feedback.find('x'):`, porque `-1` cuenta como verdadero y `0` (si está al inicio) cuenta como falso. Para saber si algo está, usa `in`:
+> [!WARNING]
+> Como `find` devuelve `-1` cuando no encuentra, **no uses** `if feedback.find('x'):`, porque `-1` cuenta como verdadero y `0` (si está al inicio) cuenta como falso. Para saber si algo está, usa `in`:
+>
+> ```python
+> if 'profesor' in feedback:
+>     print('Menciona al profesor')
+> ```
 
-```python
-if 'profesor' in feedback:
-    print('Menciona al profesor')
-```
+</details>
 
-### Separar y unir: `split()` y `join()`
+<details>
+<summary>🔹 <b>Separar y unir: <code>split()</code> y <code>join()</code></b></summary>
+
+&nbsp;
 
 ```python
 frase = 'manzana,pera,uva'
@@ -506,7 +809,12 @@ print('Ana López'.split())     # ['Ana', 'López'] (sin argumento separa por es
 print(' - '.join(frutas))      # manzana - pera - uva
 ```
 
-### f-strings: insertar variables en texto
+</details>
+
+<details>
+<summary>🔹 <b>f-strings: insertar variables en texto</b></summary>
+
+&nbsp;
 
 ```python
 nombre = 'Vale'
@@ -519,7 +827,12 @@ print(f'Precio: {precio:.2f}')                # Precio: 12.50 (2 decimales)
 
 La `f` antes de las comillas es obligatoria; sin ella las llaves se imprimen tal cual.
 
-### Caracteres especiales
+</details>
+
+<details>
+<summary>🔹 <b>Caracteres especiales</b></summary>
+
+&nbsp;
 
 ```python
 print('Línea 1\nLínea 2')    # \n salta de línea
@@ -528,7 +841,46 @@ print('Dijo: \'hola\'')       # \' permite usar comilla dentro del texto
 print("It's fácil")           # o usa comillas dobles por fuera
 ```
 
+</details>
+
+<details>
+<summary>🔹 <b>Resumen: métodos de texto en una tabla</b></summary>
+
+&nbsp;
+
+| Método | Para qué sirve | Ejemplo | Resultado |
+|---|---|---|---|
+| `len(t)` | cantidad de caracteres | `len('hola')` | `4` |
+| `t.lower()` | pasar a minúsculas | `'HOLA'.lower()` | `'hola'` |
+| `t.upper()` | pasar a mayúsculas | `'hola'.upper()` | `'HOLA'` |
+| `t.capitalize()` | primera letra del texto en mayúscula | `'hOLA mUNDO'.capitalize()` | `'Hola mundo'` |
+| `t.title()` | primera letra de cada palabra en mayúscula | `'hola mundo'.title()` | `'Hola Mundo'` |
+| `t.strip()` | quitar espacios de los lados | `' hola '.strip()` | `'hola'` |
+| `t.replace(a, b)` | reemplazar `a` por `b` | `'banana'.replace('a', 'o')` | `'bonono'` |
+| `t.find(x)` | posición de `x` (o `-1`) | `'hola'.find('l')` | `2` |
+| `t.index(x)` | posición de `x` (o error) | `'hola'.index('l')` | `2` |
+| `t.count(x)` | cuántas veces aparece `x` | `'banana'.count('a')` | `3` |
+| `t.startswith(x)` | ¿empieza con `x`? | `'hola'.startswith('ho')` | `True` |
+| `t.endswith(x)` | ¿termina con `x`? | `'hola'.endswith('la')` | `True` |
+| `t.isdigit()` | ¿solo dígitos? | `'123'.isdigit()` | `True` |
+| `t.isalpha()` | ¿solo letras? | `'hola'.isalpha()` | `True` |
+| `t.split(s)` | partir en una lista | `'a,b'.split(',')` | `['a', 'b']` |
+| `s.join(lista)` | unir una lista en texto | `'-'.join(['a', 'b'])` | `'a-b'` |
+
+</details>
+
+</details>
+
+---
+
 ## 7. Entrada del usuario con input()
+
+![Datos](https://img.shields.io/badge/Datos-2563EB?style=flat-square)
+
+<details>
+<summary><b>🔵 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 `input()` pausa el programa, espera a que la persona escriba algo y pulse Enter. **Siempre devuelve texto (`str`)**, aunque se escriba un número.
 
@@ -572,7 +924,23 @@ print(f'{nombre}, tu promedio es {promedio:.1f}')
 
 Fíjate en los paréntesis de `(nota1 + nota2) / 2`. Sin ellos se calcularía `nota1 + (nota2 / 2)`.
 
+</details>
+
+---
+
 ## 8. Listas (arreglos)
+
+![Datos](https://img.shields.io/badge/Datos-2563EB?style=flat-square)
+
+<details>
+<summary><b>🔵 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
+
+<details>
+<summary>🔹 <b>Crear listas y acceder a sus elementos</b></summary>
+
+&nbsp;
 
 Una lista guarda varios valores en orden, con un solo nombre.
 
@@ -590,14 +958,41 @@ print(frutas[1:])        # ['pera', 'uva']
 print(frutas[::-1])      # ['uva', 'pera', 'manzana']
 ```
 
-Las rebanadas funcionan igual que en el texto. A diferencia del texto, **las listas sí se pueden modificar**:
+A diferencia del texto, **las listas sí se pueden modificar**:
 
 ```python
 frutas[1] = 'kiwi'
 print(frutas)    # ['manzana', 'kiwi', 'uva']
 ```
 
-### Métodos principales
+</details>
+
+<details>
+<summary>🔹 <b>Rebanadas con paso en listas</b> &nbsp;⭐ <i>nuevo</i></summary>
+
+&nbsp;
+
+Funcionan **igual que en el texto** (`lista[inicio:fin:paso]`), pero devuelven una lista:
+
+```python
+nums = [10, 20, 30, 40, 50, 60, 70]
+#  posiciones: 0   1   2   3   4   5   6
+
+print(nums[::2])      # [10, 30, 50, 70]   (posiciones 0, 2, 4, 6)
+print(nums[1::2])     # [20, 40, 60]       (posiciones 1, 3, 5)
+print(nums[2:6:2])    # [30, 50]           (posiciones 2 y 4)
+print(nums[::-1])     # [70, 60, 50, 40, 30, 20, 10]
+print(nums[::-2])     # [70, 50, 30, 10]   (desde el final, de 2 en 2)
+print(nums[-3:])      # [50, 60, 70]       (los últimos 3)
+print(nums[:-3])      # [10, 20, 30, 40]   (todo menos los últimos 3)
+```
+
+</details>
+
+<details>
+<summary>🔹 <b>Métodos principales: agregar, quitar y buscar</b></summary>
+
+&nbsp;
 
 ```python
 nums = [10, 20, 30]
@@ -616,6 +1011,15 @@ print(30 in nums)        # True
 print(len(nums), sum(nums), max(nums), min(nums))
 ```
 
+**`index()` en listas** funciona como en el texto: da la posición de la primera coincidencia y da `ValueError` si el valor no está. También acepta una posición desde donde empezar a buscar:
+
+```python
+lista = [10, 20, 30, 20]
+print(lista.index(20))       # 1
+print(lista.index(20, 2))    # 3 (busca desde la posición 2)
+print(lista.index(99))       # ValueError: 99 is not in list
+```
+
 **Confusión frecuente entre `append` y `extend`:**
 
 ```python
@@ -628,7 +1032,12 @@ b.extend([3, 4])
 print(b)       # [1, 2, 3, 4]
 ```
 
-### Ordenar
+</details>
+
+<details>
+<summary>🔹 <b>Ordenar</b></summary>
+
+&nbsp;
 
 ```python
 notas = [8, 3, 9, 1]
@@ -640,17 +1049,23 @@ original = [8, 3, 9, 1]
 nueva = sorted(original)      # crea una lista nueva, no toca la original
 ```
 
-**Error típico:** `sort()` modifica la lista y **devuelve `None`**.
-
-```python
-notas = [3, 1, 2]
-notas = notas.sort()
-print(notas)    # None, ¡perdiste la lista!
-```
+> [!WARNING]
+> **Error típico:** `sort()` modifica la lista y **devuelve `None`**.
+>
+> ```python
+> notas = [3, 1, 2]
+> notas = notas.sort()
+> print(notas)    # None, ¡perdiste la lista!
+> ```
 
 Otro detalle: al ordenar texto, las mayúsculas van antes que las minúsculas. Para evitarlo: `palabras.sort(key=str.lower)`.
 
-### Copiar una lista: el error más traicionero
+</details>
+
+<details>
+<summary>🔹 <b>Copiar una lista: el error más traicionero</b></summary>
+
+&nbsp;
 
 ```python
 a = [1, 2, 3]
@@ -666,14 +1081,32 @@ print(c)           # [1, 2, 3, 4, 5]
 
 Con números y texto (`y = x`) no pasaba, porque esos valores no se pueden modificar. Con listas sí.
 
-### Listas y texto
+</details>
+
+<details>
+<summary>🔹 <b>Listas y texto</b></summary>
+
+&nbsp;
 
 ```python
 palabras = 'hola que tal'.split()    # ['hola', 'que', 'tal']
 print(' '.join(palabras))            # hola que tal
 ```
 
+</details>
+
+</details>
+
+---
+
 ## 9. Condicionales: if, elif, else
+
+![Control de flujo](https://img.shields.io/badge/Control_de_flujo-F59E0B?style=flat-square)
+
+<details>
+<summary><b>🟡 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 Un `if` ejecuta un bloque **solo si** la condición es verdadera.
 
@@ -717,15 +1150,16 @@ else:
 # imprime: Bueno
 ```
 
-**El orden importa.** Este código está mal:
-
-```python
-nota = 95
-if nota >= 70:
-    print('Bueno')
-elif nota >= 90:
-    print('Excelente')    # nunca se ejecuta: con 95 ya entró al primero
-```
+> [!WARNING]
+> **El orden importa.** Este código está mal:
+>
+> ```python
+> nota = 95
+> if nota >= 70:
+>     print('Bueno')
+> elif nota >= 90:
+>     print('Excelente')    # nunca se ejecuta: con 95 ya entró al primero
+> ```
 
 Regla práctica: ordena las condiciones de la más específica a la más general.
 
@@ -808,7 +1242,18 @@ print(mayor)    # 12
 - Forma abreviada (operador ternario): `estado = 'mayor' if edad >= 18 else 'menor'`.
 - Para dejar un bloque vacío mientras construyes tu programa, escribe `pass`.
 
+</details>
+
+---
+
 ## 10. Ciclo while
+
+![Control de flujo](https://img.shields.io/badge/Control_de_flujo-F59E0B?style=flat-square)
+
+<details>
+<summary><b>🟡 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 `while` repite un bloque **mientras la condición sea verdadera**. Todo `while` tiene tres piezas:
 
@@ -824,13 +1269,14 @@ while contador <= 5:         # 2. condición
 print('Fin')                 # 1 2 3 4 5 Fin
 ```
 
-**Bucle infinito:** si olvidas actualizar la variable, la condición nunca cambia y el programa no termina. Para detenerlo en la terminal, pulsa `Ctrl + C`.
-
-```python
-n = 1
-while n <= 5:
-    print(n)      # falta n += 1 → se imprime 1 para siempre
-```
+> [!WARNING]
+> **Bucle infinito:** si olvidas actualizar la variable, la condición nunca cambia y el programa no termina. Para detenerlo en la terminal, pulsa <kbd>Ctrl</kbd> + <kbd>C</kbd>.
+>
+> ```python
+> n = 1
+> while n <= 5:
+>     print(n)      # falta n += 1 → se imprime 1 para siempre
+> ```
 
 ### Acumuladores y contadores
 
@@ -905,7 +1351,18 @@ else:
     print('Sin intentos')   # el else de while corre si NO hubo break
 ```
 
+</details>
+
+---
+
 ## 11. Ciclo for
+
+![Control de flujo](https://img.shields.io/badge/Control_de_flujo-F59E0B?style=flat-square)
+
+<details>
+<summary><b>🟡 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 `for` recorre una secuencia elemento por elemento. Úsalo cuando sabes **cuántas veces** repetir o **qué** recorrer.
 
@@ -936,7 +1393,7 @@ for i in range(10, 0, -1):  # 10, 9, 8 ... 1  (cuenta regresiva)
     print(i)
 ```
 
-La regla es la misma que en las rebanadas: **el final nunca se incluye**. Para llegar hasta 10, escribe `range(1, 11)`.
+La regla es la misma que en las rebanadas: **el final nunca se incluye**. Para llegar hasta 10, escribe `range(1, 11)`. Y el paso funciona igual que en `texto[inicio:fin:paso]`.
 
 ### Recorrer con posición
 
@@ -1014,14 +1471,13 @@ for i in range(1, 4):
         print(f'{i} x {j} = {i * j}')
 ```
 
-### ¿for o while?
+> [!CAUTION]
+> No agregues ni quites elementos de una lista mientras la recorres con `for`; da resultados raros. Crea una lista nueva en su lugar.
 
-- **for**: sabes qué recorrer o cuántas veces repetir.
-- **while**: repites hasta que ocurra algo y no sabes cuántas vueltas serán (una contraseña correcta, el usuario escribe `0`...).
+<details>
+<summary>🧭 <b>¿Cómo sé si necesito while o for?</b></summary>
 
-**Cuidado:** no agregues ni quites elementos de una lista mientras la recorres con `for`; da resultados raros. Crea una lista nueva en su lugar.
-
-### Cómo identificar si necesitas while o for
+&nbsp;
 
 La pregunta clave es: **¿puedo saber, antes de empezar el ciclo, cuántas vueltas dará o qué elementos voy a recorrer?** Si la respuesta es sí, usa `for`. Si depende de algo que ocurre mientras el programa corre, usa `while`.
 
@@ -1034,7 +1490,7 @@ Hazte estas tres preguntas en orden:
 **Palabras del enunciado que delatan el ciclo:**
 
 | El enunciado dice… | Ciclo | Por qué |
-| --- | --- | --- |
+|---|---|---|
 | «Para cada…», «recorre…», «por cada elemento» | `for` | Hay una colección definida |
 | «Del 1 al 100», «los primeros 10», «5 veces» | `for` | La cantidad se conoce de antemano |
 | «Imprime cada letra de una palabra» | `for` | Recorres un texto |
@@ -1043,7 +1499,8 @@ Hazte estas tres preguntas en orden:
 | «Mientras haya saldo / el número sea mayor a 1» | `while` | La condición cambia durante el proceso |
 | «Menú que se repite hasta elegir salir» | `while` | Termina cuando la persona decida |
 
-**Un malentendido común:** «saber cuántas vueltas» no significa conocer el número de memoria. Si tienes una lista, el ciclo `for` sigue siendo el correcto aunque no sepas cuántos elementos tiene, porque Python lo calcula por ti (`len(lista)`). Lo que importa es que la cantidad quede definida **antes** de empezar.
+> [!NOTE]
+> **Un malentendido común:** «saber cuántas vueltas» no significa conocer el número de memoria. Si tienes una lista, el ciclo `for` sigue siendo el correcto aunque no sepas cuántos elementos tiene, porque Python lo calcula por ti (`len(lista)`). Lo que importa es que la cantidad quede definida **antes** de empezar.
 
 **Cuando los dos sirven, prefiere `for`.** Es más corto y no corre el riesgo de olvidar la línea que actualiza el contador y crear un bucle infinito.
 
@@ -1092,7 +1549,7 @@ print(total / 5)
 **Prueba rápida:** decide el ciclo de cada enunciado antes de ver la respuesta.
 
 | Enunciado | Ciclo |
-| --- | --- |
+|---|---|
 | Pide 5 nombres y guárdalos en una lista | `for` (son 5) |
 | Pide nombres hasta que se escriba `fin` | `while` |
 | Calcula el factorial de un número `n` | `for` (va de 1 a `n`) |
@@ -1105,9 +1562,23 @@ print(total / 5)
 - `while True` con `break` adentro: se usa cuando la condición de salida se descubre a mitad del bloque (por ejemplo, justo después de pedir un dato).
 - `for` con `break` adentro: se usa cuando recorres una colección pero quieres detenerte al encontrar lo que buscabas (el primer número par, por ejemplo).
 
-Si no te decides, escribe la frase «repite \_\_\_» en español. Si la completas con «para cada…» o «N veces», es `for`; si la completas con «hasta que…» o «mientras…», es `while`.
+> [!TIP]
+> Si no te decides, escribe la frase «repite ___» en español. Si la completas con «para cada…» o «N veces», es `for`; si la completas con «hasta que…» o «mientras…», es `while`.
+
+</details>
+
+</details>
+
+---
 
 ## 12. Funciones
+
+![Funciones y práctica](https://img.shields.io/badge/Funciones_y_pr%C3%A1ctica-06B6D4?style=flat-square)
+
+<details>
+<summary><b>🩵 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 Una función es un bloque de código con nombre que puedes reutilizar. Se define con `def` y se **ejecuta al llamarla**.
 
@@ -1139,7 +1610,8 @@ El **parámetro** es el nombre dentro de la definición (`nombre`); el **argumen
 
 ### return: devolver un resultado
 
-**Confusión muy común:** `print` muestra algo en pantalla; `return` **entrega un valor** para usarlo después.
+> [!IMPORTANT]
+> **Confusión muy común:** `print` muestra algo en pantalla; `return` **entrega un valor** para usarlo después.
 
 ```python
 def sumar_print(a, b):
@@ -1229,17 +1701,28 @@ Error típico: poner el `return` **dentro** del `for` en el lugar equivocado, y 
 - Define la función **antes** de llamarla en tu archivo.
 - Si quieres explicar qué hace, escribe un texto entre triples comillas en la primera línea de la función (docstring).
 
+</details>
+
+---
+
 ## 13. Cómo leer los errores y cómo practicar
+
+![Funciones y práctica](https://img.shields.io/badge/Funciones_y_pr%C3%A1ctica-06B6D4?style=flat-square)
+
+<details>
+<summary><b>🩵 ▶ Abrir capítulo</b></summary>
+
+&nbsp;
 
 Cuando Python falla, muestra un mensaje. **Lee la última línea primero**: dice el tipo de error y la línea donde ocurrió.
 
 | Error | Qué significa | Causa típica |
-| --- | --- | --- |
+|---|---|---|
 | `SyntaxError` | La escritura es inválida | Falta `:`, comilla o paréntesis sin cerrar, `=` en vez de `==` |
 | `IndentationError` | Mala indentación | Mezclaste espacios, o falta sangría tras `:` |
 | `NameError` | Nombre no definido | Typo en la variable, o la usaste antes de crearla |
 | `TypeError` | Tipo equivocado | `'5' + 5`, o faltan argumentos a una función |
-| `ValueError` | Valor inválido | `int('hola')` |
+| `ValueError` | Valor inválido | `int('hola')`, o `'hola'.index('z')` |
 | `IndexError` | Posición inexistente | `lista[10]` en una lista corta |
 | `ZeroDivisionError` | División entre cero | `x / 0` |
 
@@ -1251,4 +1734,24 @@ Cuando Python falla, muestra un mensaje. **Lee la última línea primero**: dice
 4. **Revisa los casos límite:** lista vacía, número cero, texto vacío, un solo elemento.
 5. **Ejecuta un trozo a la vez** en lugar de escribir 50 líneas y probar al final.
 
+### Práctica sugerida (en este orden)
 
+- 🟣 **Variables y texto:** pide nombre y apellido y muestra iniciales y la cantidad de letras; recorta un comentario a 13 caracteres y añade `...` si es más largo; muestra un texto al revés y de 2 en 2.
+- 🟣 **Operadores:** pide un número de 3 dígitos y muestra sus dígitos por separado usando `%` y `//`.
+- 🟡 **if/elif/else:** clasificar un triángulo según sus lados; calcular el precio con descuentos por tramos.
+- 🟡 **while:** menú que se repite hasta salir; adivinar un número con pistas.
+- 🟡 **for:** tabla de multiplicar; contar vocales; mayor y menor de una lista.
+- 🔵 **Listas:** eliminar duplicados de una lista; calcular el promedio de notas ingresadas.
+- 🩵 **Funciones:** convierte cada ejercicio anterior en una función con parámetros y `return`.
+
+</details>
+
+---
+
+<div align="center">
+
+💜 Hecho con constancia durante la **beca SENPRENDE** 💜
+
+<sub>Python · VS Code · Git y GitHub</sub>
+
+</div>
