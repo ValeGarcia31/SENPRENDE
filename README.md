@@ -30,7 +30,7 @@ La guía explica cada tema con ejemplos y con **los errores que más confunden**
 
 **Cómo usarla:** copia cada ejemplo en un archivo `.py` de VS Code, ejecútalo y **modifícalo** para ver qué cambia. Los comentarios con `#` muestran lo que debería aparecer en pantalla. Leer no basta: la lógica se entrena escribiendo código, equivocándose y corrigiendo.
 
-> [!NOTE]
+> [!NOTA]
 > Todos los ejemplos usan comillas simples `'` para el texto. En Python son iguales a las dobles `"`, pero así el código queda más limpio.
 
 </td>
