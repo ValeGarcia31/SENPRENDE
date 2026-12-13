@@ -9,7 +9,8 @@
 ### Mis apuntes, ejemplos y ejercicios del curso · Beca SENPRENDE
 
 <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14">
-<img src="https://img.shields.io/badge/Beca-SENPRENDE-7C3AED?style=for-the-badge" alt="Beca SENPRENDE y Algorithmics">
+<img src="https://img.shields.io/badge/Beca-SENPRENDE-7C3AED?style=for-the-badge" alt="Beca SENPRENDE">
+<img src="https://img.shields.io/badge/Curso-Algorithmics-2563EB?style=for-the-badge" alt="Curso Algorithmics">
 <img src="https://img.shields.io/badge/Hecho_con-VS_Code-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 <img src="https://img.shields.io/badge/Estado-Aprendiendo-F59E0B?style=for-the-badge" alt="Estado: aprendiendo">
 
