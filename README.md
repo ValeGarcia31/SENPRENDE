@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="imagenes/banner_senprende.png" alt="Banner SENPRENDE" width="800">
+</p>
+
 # Guía de Python para principiantes
 
 *Variables, tipos de datos, operadores, texto, listas, condicionales, bucles y funciones, con ejemplos y los errores que más confunden.*
