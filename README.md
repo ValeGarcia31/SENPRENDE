@@ -1751,7 +1751,7 @@ Cuando Python falla, muestra un mensaje. **Lee la última línea primero**: dice
 
 <div align="center">
 
-💜 Hecho con constancia durante la **beca SENPRENDE** 💜
+💜 Hecho con constancia durante la **beca SENPRENDE** - Valeria García 💜
 
 <sub>Python · VS Code · Git y GitHub</sub>
 
