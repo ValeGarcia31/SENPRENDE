@@ -4,34 +4,9 @@
 
 <br>
 
-<table align="center">
-<tr>
-<td align="center" width="180">
-
-⬛⬛⬛🟦🟦🟦🟦🟦⬛⬛⬛⬛<br>
-⬛⬛🟦⬜🟦🟦🟦🟦🟦⬛⬛⬛<br>
-⬛⬛🟦🟦🟦🟦🟦🟦🟦⬛⬛⬛<br>
-⬛⬛⬛⬛⬛🟦🟦🟦🟦🟨🟨⬛<br>
-⬛🟦🟦🟦🟦🟦🟦🟦🟦🟨🟨🟨<br>
-🟦🟦🟦🟦🟦🟦🟦🟨🟨🟨🟨🟨<br>
-🟦🟦🟦🟨🟨🟨🟨🟨🟨🟨🟨🟨<br>
-⬛🟦🟨🟨🟨🟨🟨🟨🟨🟨🟨⬛<br>
-⬛⬛🟨🟨🟨🟨⬛⬛⬛⬛⬛⬛<br>
-⬛⬛⬛🟨🟨🟨🟨🟨🟨🟨⬛⬛<br>
-⬛⬛⬛🟨🟨🟨🟨🟨⬜🟨⬛⬛<br>
-⬛⬛⬛⬛🟨🟨🟨🟨🟨⬛⬛⬛
-
-</td>
-<td align="left">
-
-# Guía de Python para principiantes
+# 🐍 Guía de Python para principiantes
 
 ### Mis apuntes, ejemplos y ejercicios del curso · Beca SENPRENDE
-
-</td>
-</tr>
-</table>
-
 
 <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14">
 <img src="https://img.shields.io/badge/Beca-SENPRENDE-7C3AED?style=for-the-badge" alt="Beca SENPRENDE">
