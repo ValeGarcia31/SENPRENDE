@@ -4,9 +4,13 @@
 
 <br>
 
-# 🐍 Guía de Python para principiantes
+<h1>
+  <img src="https://shields.io" height="30" align="center" alt="Python">
+  Guía de Python para principiantes
+</h1>
 
 ### Mis apuntes, ejemplos y ejercicios del curso · Beca SENPRENDE
+
 
 <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.14">
 <img src="https://img.shields.io/badge/Beca-SENPRENDE-7C3AED?style=for-the-badge" alt="Beca SENPRENDE">
