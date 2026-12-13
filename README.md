@@ -2,6 +2,14 @@
   <img src="imagenes/banner_senprende.png" alt="Banner SENPRENDE" width="800">
 </p>
 
+## Sobre este repositorio
+
+Aquí reúno mis ejercicios y apuntes del curso de Python de la beca SENPRENDE, a la que fui seleccionada junto con otras 99 personas.
+
+<p align="center">
+  <img src="imagenes/beca_senprende_seleccion.png" alt="Anuncio de selección para la beca SENPRENDE" width="350">
+</p>
+
 # Guía de Python para principiantes
 
 *Variables, tipos de datos, operadores, texto, listas, condicionales, bucles y funciones, con ejemplos y los errores que más confunden.*
