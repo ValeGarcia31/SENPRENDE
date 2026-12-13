@@ -4,7 +4,7 @@
 
 ## Cómo usar esta guía
 
-Copia cada ejemplo en un archivo `.py` de VS Code, ejecútalo y **modifícalo** para ver qué cambia. Los comentarios con `#` indican lo que debería aparecer en pantalla. Leer no basta: la lógica se entrena escribiendo código, equivocándose y corrigiendo.
+Los comentarios con `#` indican lo que debería aparecer en pantalla. Leer no basta: la lógica se entrena escribiendo código, equivocándose y corrigiendo.
 
 Todos los ejemplos usan comillas simples `'` para el texto. En Python son iguales a las dobles `"`, pero así el código queda más limpio.
 
@@ -1239,14 +1239,4 @@ Cuando Python falla, muestra un mensaje. **Lee la última línea primero**: dice
 4. **Revisa los casos límite:** lista vacía, número cero, texto vacío, un solo elemento.
 5. **Ejecuta un trozo a la vez** en lugar de escribir 50 líneas y probar al final.
 
-### Práctica sugerida (en este orden)
 
-- **Variables y texto:** pide nombre y apellido y muestra iniciales y la cantidad de letras; recorta un comentario a 13 caracteres y añade `...` si es más largo.
-- **Operadores:** pide un número de 3 dígitos y muestra sus dígitos por separado usando `%` y `//`.
-- **if/elif/else:** clasificar un triángulo según sus lados; calcular el precio con descuentos por tramos.
-- **while:** menú que se repite hasta salir; adivinar un número con pistas.
-- **for:** tabla de multiplicar; contar vocales; mayor y menor de una lista.
-- **Listas:** eliminar duplicados de una lista; calcular el promedio de notas ingresadas.
-- **Funciones:** convierte cada ejercicio anterior en una función con parámetros y `return`.
-
-Cuando termines un ejercicio, mándamelo y lo revisamos juntas: te marco qué está bien, qué se puede simplificar y dónde se puede romper.
